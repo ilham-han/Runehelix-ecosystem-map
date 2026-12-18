@@ -1,5 +1,5 @@
 /*
- * MOTD Ecosystem Map — one active tab
+ * Runehelix Ecosystem Map — one active tab
  *
  * Only one browser tab edits and syncs at a time. When the app opens in another tab, the older tab
  * saves its work, stops syncing and offers "Use in this tab" (which reloads it and takes over).

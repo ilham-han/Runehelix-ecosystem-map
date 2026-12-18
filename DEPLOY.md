@@ -1,4 +1,4 @@
-# Deploy MOTD Ecosystem Map
+# Deploy Runehelix Ecosystem Map
 
 The app is a static site: `index.html`, `styles.css`, `app.js`, `i18n.js`, `templates.js`, `storage.js`,
 `images.js`, `tabs.js`, `sync.js`, `sync-config.js`, the `vendor/` folder and `site.webmanifest`.
@@ -23,7 +23,7 @@ GitHub Pages is already switched on for this repository. To check or change it:
 2. Under **Build and deployment → Source**, choose **Deploy from a branch**.
 3. Choose branch **`main`** and folder **`/ (root)`**, then **Save**.
 4. Wait a minute or two. The page shows the live address, normally
-   `https://ilham-han.github.io/MOTD-ecosystem-map/`.
+   `https://ilham-han.github.io/Runehelix-ecosystem-map/`.
 
 Every push or merge to `main` publishes a new version automatically.
 
@@ -33,7 +33,7 @@ Every push or merge to `main` publishes a new version automatically.
    - For the bare domain (`motd.co.id`): four **A** records pointing to
      `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`.
    - For `www.motd.co.id`: a **CNAME** record pointing to `ilham-han.github.io`
-     (the user domain only, without `/MOTD-ecosystem-map`).
+     (the user domain only, without `/Runehelix-ecosystem-map`).
    - Remove any older A or CNAME records for the same names; they conflict.
 2. In **Settings → Pages → Custom domain**, enter the domain and **Save**. GitHub commits a
    `CNAME` file for you. Do not create or edit that file by hand: a typo in it (for example
@@ -60,7 +60,7 @@ Docs: [Get started with Netlify Drop](https://docs.netlify.com/start/get-started
 ## Option 3: Vercel
 
 1. Log in at <https://vercel.com> with your GitHub account.
-2. Choose **Add New → Project** and **Import** the `MOTD-ecosystem-map` repository.
+2. Choose **Add New → Project** and **Import** the `Runehelix-ecosystem-map` repository.
 3. Set **Framework Preset** to **Other**. Leave the build command and output directory empty.
 4. Click **Deploy**. Vercel gives you an address ending in `.vercel.app` and redeploys on every push to `main`.
 
@@ -71,4 +71,4 @@ Docs: [Import an existing project](https://vercel.com/docs/getting-started-with-
 - Open the live address and check that the **Language** menu switches between English and Bahasa Indonesia.
 - If cloud sync is set up, click the sync button, sign in and check that it shows **Synced**.
 - Share a direct link to a language with `?lang=`, for example
-  `https://ilham-han.github.io/MOTD-ecosystem-map/?lang=id`.
+  `https://ilham-han.github.io/Runehelix-ecosystem-map/?lang=id`.

@@ -1,5 +1,5 @@
 /*
- * MOTD Ecosystem Map — project templates
+ * Runehelix Ecosystem Map — project templates
  *
  * "New project" can start from any template in TEMPLATES, and "Template" in the Projects panel adds
  * a copy of a template's maps to the open project; the template itself never changes.

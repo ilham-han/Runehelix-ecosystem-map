@@ -1,5 +1,5 @@
 /*
- * MOTD Ecosystem Map — internationalisation (i18n)
+ * Runehelix Ecosystem Map — internationalisation (i18n)
  *
  * - Every UI string lives in `translations`, keyed by language code.
  * - English (`en`) is the reference: any key missing in another language falls back to English.
@@ -322,7 +322,7 @@ const I18N = (() => {
       create: "Create",
       addTemplate: "Add maps",
       otherTabTitle: "Open in another tab",
-      otherTabText: "MOTD Ecosystem Map is now open in another tab. This tab saved your work and stopped, so the two tabs cannot overwrite each other or sign each other out.",
+      otherTabText: "Runehelix Ecosystem Map is now open in another tab. This tab saved your work and stopped, so the two tabs cannot overwrite each other or sign each other out.",
       useHere: "Use in this tab",
       syncSignedOutUnexpected: "You were signed out automatically on {time}: {reason} Your projects are still on this device; sign in again to continue syncing.",
       reasonTokenReused: "the sign-in was renewed in two places at once (often two open tabs), so the server ended it for safety.",
@@ -734,7 +734,7 @@ const I18N = (() => {
       create: "Buat",
       addTemplate: "Tambahkan peta",
       otherTabTitle: "Terbuka di tab lain",
-      otherTabText: "MOTD Ecosystem Map sekarang terbuka di tab lain. Tab ini sudah menyimpan pekerjaan Anda lalu berhenti, supaya kedua tab tidak saling menimpa atau saling mengeluarkan dari sinkron.",
+      otherTabText: "Runehelix Ecosystem Map sekarang terbuka di tab lain. Tab ini sudah menyimpan pekerjaan Anda lalu berhenti, supaya kedua tab tidak saling menimpa atau saling mengeluarkan dari sinkron.",
       useHere: "Pakai di tab ini",
       syncSignedOutUnexpected: "Anda keluar otomatis pada {time}: {reason} Proyek Anda tetap ada di perangkat ini; masuk lagi untuk melanjutkan sinkron.",
       reasonTokenReused: "login diperbarui di dua tempat sekaligus (biasanya dua tab terbuka), jadi server mengakhirinya demi keamanan.",

@@ -1,5 +1,5 @@
 /*
- * MOTD Ecosystem Map — cloud sync with Supabase
+ * Runehelix Ecosystem Map — cloud sync with Supabase
  *
  * Off unless sync-config.js has a Supabase URL and publishable key (see SYNC_SETUP.md).
  * The app keeps working fully offline; this module copies records between the browser store

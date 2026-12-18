@@ -434,7 +434,7 @@ function renderMapTabs() {
   });
   if (!map || atlasOpen) return;
   mapTitle.textContent = displayName(map.name, "mainMapName");
-  document.title = `${displayName(map.name, "mainMapName")} · ${displayName(project.name, "untitledProject")} · MOTD Ecosystem Map`;
+  document.title = `${displayName(map.name, "mainMapName")} · ${displayName(project.name, "untitledProject")} · Runehelix Ecosystem Map`;
 }
 
 function displayName(name, fallbackKey) {
@@ -1388,7 +1388,7 @@ document.querySelector("#export-world").addEventListener("click", () => {
     atlas: Atlas.exportAtlas(project, mapsOf(project.id)),
     maps: mapsOf(project.id).map(exportMap),
   };
-  download(`${slugify(project.name) || "motd-project"}.json`, file);
+  download(`${slugify(project.name) || "runehelix-project"}.json`, file);
 });
 
 document.querySelector("#import-project").addEventListener("change", async (event) => {

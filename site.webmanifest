@@ -1,6 +1,6 @@
 {
-  "name": "MOTD Ecosystem Map",
-  "short_name": "MOTD Map",
+  "name": "Runehelix Ecosystem Map",
+  "short_name": "Runehelix Map",
   "description": "A speculative evolution ecosystem map builder for worldbuilding creators.",
   "start_url": "./index.html",
   "display": "standalone",

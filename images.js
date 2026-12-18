@@ -1,5 +1,5 @@
 /*
- * MOTD Ecosystem Map — image compression
+ * Runehelix Ecosystem Map — image compression
  *
  * Images are shrunk before they are stored, so many worlds fit in browser storage and
  * sync quickly: the longest side is limited to MAX_SIDE pixels and the picture is re-encoded as

@@ -1,5 +1,5 @@
 /*
- * MOTD Ecosystem Map — local storage for projects, maps and images
+ * Runehelix Ecosystem Map — local storage for projects, maps and images
  *
  * Everything is stored as flat records with the same shape that cloud sync uses:
  *   { id, kind: "project" | "map" | "image", projectId?, name?, data, createdAt, updatedAt,

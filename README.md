@@ -1,4 +1,4 @@
-# MOTD Ecosystem Map
+# Runehelix Ecosystem Map
 
 A browser app for building speculative evolution and alien horror ecosystem maps.
 
@@ -7,7 +7,7 @@ A browser app for building speculative evolution and alien horror ecosystem maps
 On Windows, double-click:
 
 ```text
-Open MOTD Ecosystem Map.cmd
+Open Runehelix Ecosystem Map.cmd
 ```
 
 On any system, open `index.html` in your browser. No install or internet connection is needed.

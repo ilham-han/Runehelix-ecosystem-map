@@ -1,4 +1,4 @@
--- MOTD Ecosystem Map: cloud sync table for Supabase.
+-- Runehelix Ecosystem Map: cloud sync table for Supabase.
 -- Run once in the Supabase dashboard: SQL Editor -> New query -> paste -> Run.
 -- Safe to run again; it only creates what is missing and replaces the policies and trigger.
 

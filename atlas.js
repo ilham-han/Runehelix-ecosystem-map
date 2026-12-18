@@ -1,5 +1,5 @@
 /*
- * MOTD Ecosystem Map — world map and region maps (the "atlas")
+ * Runehelix Ecosystem Map — world map and region maps (the "atlas")
  *
  * A project can have one world map and any number of region maps cut from it or from other
  * regions. Each is a sheet: a grid of biome cells painted by hand, made by a generator (Pangea,
